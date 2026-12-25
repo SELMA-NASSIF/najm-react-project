@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;450;500;550;600;650;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  color-scheme: dark;
+  --display: 'Space Grotesk', 'DM Sans', sans-serif;
+  --mono: 'DM Mono', monospace;
+  --accent: #8ba5ff;
+  --accent-hover: #7794fa;
+  --accent-line: #839cff61;
+  --accent-wash: #7898ff12;
+  --accent-shadow: #5d82ff2b;
+  --page: #0b0e15;
+  --surface: #10141e;
+  --surface-raised: #131925;
+  --heading: #f0f2f8;
+  --body: #a4aaba;
+  --muted: #788196;
+  --faint: #555f73;
+  --line: #ffffff10;
+  --line-strong: #ffffff1b;
+  --hero-glow: #5774e41b;
+  --glass: #141a25d9;
+  --glass-border: #ffffff20;
+  --orbit-line: #92aaff1b;
+  --art-card-a: #172033ed;
+  --art-card-b: #131a29ef;
+  --card-shadow: 0 25px 65px #03061065;
+  --card-shadow-color: #00000036;
+  --contact-bg: #0e1420;
+  color: var(--heading);
+  background: var(--page);
+  scroll-behavior: smooth;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --accent: #4667d9;
+  --accent-hover: #3857c2;
+  --accent-line: #4667d95c;
+  --accent-wash: #4667d90d;
+  --accent-shadow: #4667d928;
+  --page: #f8f9fc;
+  --surface: #ffffff;
+  --surface-raised: #f4f6fb;
+  --heading: #171d2d;
+  --body: #555f73;
+  --muted: #737e93;
+  --faint: #a4acba;
+  --line: #15254812;
+  --line-strong: #15254823;
+  --hero-glow: #667fe31a;
+  --glass: #fffffff0;
+  --glass-border: #ffffffba;
+  --orbit-line: #526bc61c;
+  --art-card-a: #f4f6ff;
+  --art-card-b: #e8edfb;
+  --card-shadow: 0 25px 65px #4e5e8a24;
+  --card-shadow-color: #2a345015;
+  --contact-bg: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--page);
+  transition: background-color 260ms ease;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fff;
+  background: #617de4;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
